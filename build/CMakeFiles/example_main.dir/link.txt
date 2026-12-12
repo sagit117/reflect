@@ -1,1 +1,0 @@
-/usr/bin/clang -g -Xlinker --dependency-file=CMakeFiles/example_main.dir/link.d CMakeFiles/example_main.dir/example/main.c.o -o example_main  libreflect.a

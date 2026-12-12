@@ -1,4 +1,0 @@
-/home/axel/Документы/prog/C lang/reflect/build/CMakeFiles/reflect.dir
-/home/axel/Документы/prog/C lang/reflect/build/CMakeFiles/example_main.dir
-/home/axel/Документы/prog/C lang/reflect/build/CMakeFiles/edit_cache.dir
-/home/axel/Документы/prog/C lang/reflect/build/CMakeFiles/rebuild_cache.dir
