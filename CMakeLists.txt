@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.21)
 project(reflect VERSION 0.1.0 LANGUAGES C)
 
 # Стандарт C23
-set(CMAKE_C_STANDARD 23)
+# set(CMAKE_C_STANDARD 23)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_C_EXTENSIONS OFF)
 
@@ -16,6 +16,9 @@ file(GLOB_RECURSE LIB_SOURCES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/src
 
 add_library(${PROJECT_NAME} ${LIB_SOURCES})
 add_library(${PROJECT_NAME}::${PROJECT_NAME} ALIAS ${PROJECT_NAME})
+
+target_compile_features(${PROJECT_NAME} PUBLIC c_std_23)
+set_target_properties(${PROJECT_NAME} PROPERTIES C_EXTENSIONS OFF)
 
 # Настройка путей к заголовкам
 target_include_directories(${PROJECT_NAME}
