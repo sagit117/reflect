@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/axel/Документы/prog/C lang/reflect/build",
+  "command": "/usr/bin/clang  -I\"/home/axel/Документы/prog/C lang/reflect/include\" -I\"/home/axel/Документы/prog/C lang/reflect/src\" -g -std=c23 -Wall -Wextra -Wpedantic -O0 -g3 -o CMakeFiles/reflect.dir/src/reflect.c.o -c \"/home/axel/Документы/prog/C lang/reflect/src/reflect.c\"",
+  "file": "/home/axel/Документы/prog/C lang/reflect/src/reflect.c",
+  "output": "CMakeFiles/reflect.dir/src/reflect.c.o"
+},
+{
+  "directory": "/home/axel/Документы/prog/C lang/reflect/build",
+  "command": "/usr/bin/clang  -I\"/home/axel/Документы/prog/C lang/reflect/include\" -g -std=c23 -o CMakeFiles/example_main.dir/example/main.c.o -c \"/home/axel/Документы/prog/C lang/reflect/example/main.c\"",
+  "file": "/home/axel/Документы/prog/C lang/reflect/example/main.c",
+  "output": "CMakeFiles/example_main.dir/example/main.c.o"
+}
+]

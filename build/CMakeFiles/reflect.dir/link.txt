@@ -1,0 +1,2 @@
+/usr/bin/llvm-ar qc libreflect.a CMakeFiles/reflect.dir/src/reflect.c.o
+/usr/bin/llvm-ranlib libreflect.a
